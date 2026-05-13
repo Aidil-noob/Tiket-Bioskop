@@ -72,74 +72,80 @@ require_once 'auth.php';
 
     <?php if ($role === 'admin') { ?>
         <a href="tampil_film.php" class="menu-card">
-            <div class="icon">📋</div><div class="label">Daftar Film</div>
+            <div class="icon"></div><div class="label">Daftar Film</div>
         </a>
         <a href="tambah_film.php" class="menu-card">
-            <div class="icon">➕</div><div class="label">Tambah Film</div>
+            <div class="icon"></div><div class="label">Tambah Film</div>
         </a>
         <a href="edit_film.php" class="menu-card">
-            <div class="icon">✏️</div><div class="label">Edit Daftar Film</div>
+            <div class="icon"></div><div class="label">Edit Daftar Film</div>
         </a>
         <a href="hapus_film.php" class="menu-card">
-            <div class="icon">🗑️</div><div class="label">Hapus Film</div>
+            <div class="icon"></div><div class="label">Hapus Film</div>
         </a>
         <a href="tampil_studio.php" class="menu-card">
-            <div class="icon">🎭</div><div class="label">Daftar Studio</div>
+            <div class="icon"></div><div class="label">Daftar Studio</div>
         </a>
         <a href="tambah_studio.php" class="menu-card">
-            <div class="icon">➕</div><div class="label">Tambah Studio</div>
+            <div class="icon"></div><div class="label">Tambah Studio</div>
         </a>
         <a href="tampil_jadwal.php" class="menu-card">
-            <div class="icon">🗓️</div><div class="label">Daftar Jadwal</div>
+            <div class="icon"></div><div class="label">Daftar Jadwal</div>
         </a>
         <a href="tambah_jadwal.php" class="menu-card">
-            <div class="icon">➕</div><div class="label">Tambah Jadwal</div>
+            <div class="icon"></div><div class="label">Tambah Jadwal</div>
+        </a>
+        <a href="hapus_jadwal.php" class="menu-card">
+            <div class="icon"></div><div class="label">Hapus Jadwal</div>
         </a>
         <a href="tampil_pelanggan.php" class="menu-card">
-            <div class="icon">👥</div><div class="label">Daftar Pelanggan</div>
+            <div class="icon"></div><div class="label">Daftar Pelanggan</div>
         </a>
         <a href="tambah_pelanggan.php" class="menu-card">
-            <div class="icon">➕</div><div class="label">Tambah Pelanggan</div>
+            <div class="icon"></div><div class="label">Tambah Pelanggan</div>
         </a>
         <a href="tampil_transaksi.php" class="menu-card">
-            <div class="icon">🎟️</div><div class="label">Daftar Transaksi</div>
+            <div class="icon"></div><div class="label">Daftar Transaksi</div>
         </a>
         <a href="tambah_transaksi.php" class="menu-card">
-            <div class="icon">🛒</div><div class="label">Beli Tiket</div>
+            <div class="icon"></div><div class="label">Beli Tiket</div>
         </a>
 
     <?php } elseif ($role === 'operator') { ?>
         <a href="tampil_transaksi.php" class="menu-card">
-            <div class="icon">🎟️</div><div class="label">Daftar Transaksi</div>
+            <div class="icon"></div><div class="label">Daftar Transaksi</div>
         </a>
         <a href="tambah_transaksi.php" class="menu-card">
-            <div class="icon">🛒</div><div class="label">Pesan Tiket</div>
+            <div class="icon"></div><div class="label">Pesan Tiket</div>
         </a>
         <a href="tampil_jadwal.php" class="menu-card">
-            <div class="icon">🗓️</div><div class="label">Daftar Jadwal</div>
+            <div class="icon"></div><div class="label">Daftar Jadwal</div>
         </a>
         <a href="tambah_jadwal.php" class="menu-card">
-            <div class="icon">➕</div><div class="label">Tambah Jadwal</div>
+            <div class="icon"></div><div class="label">Tambah Jadwal</div>
+        </a>
+        <a href="hapus_jadwal.php" class="menu-card">
+            <div class="icon"></div><div class="label">Hapus Jadwal</div>
         </a>
         <a href="tampil_film.php" class="menu-card">
-            <div class="icon">📋</div><div class="label">Daftar Film</div>
+            <div class="icon"></div><div class="label">Daftar Film</div>
         </a>
 
     <?php } elseif ($role === 'user') { ?>
         <a href="tampil_film.php" class="menu-card">
-            <div class="icon">🎬</div><div class="label">Daftar Film</div>
+            <div class="icon"></div><div class="label">Daftar Film</div>
         </a>
         <a href="tampil_jadwal.php" class="menu-card">
-            <div class="icon">🗓️</div><div class="label">Jadwal Tayang</div>
+            <div class="icon"></div><div class="label">Jadwal Tayang</div>
         </a>
         <a href="tambah_transaksi.php" class="menu-card">
-            <div class="icon">🛒</div><div class="label">Pesan Tiket</div>
+            <div class="icon"></div><div class="label">Pesan Tiket</div>
         </a>
     <?php } ?>
 
 </div>
 
-<a href="logout.php" class="logout">🚪 Logout</a>
+<a href="logout.php" class="logout">Logout</a>
 
 </body>
 </html>

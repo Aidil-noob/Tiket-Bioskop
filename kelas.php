@@ -87,6 +87,14 @@ class database {
 		return $data;
     }
 
+    function hapus_jadwal($id_jadwal)
+	{
+		$query=mysqli_query($this->koneksi, "DELETE FROM jadwal_tayang WHERE id_jadwal = '$id_jadwal'");
+		if($query) echo "berhasil dihapus";
+		else echo "gagal";
+	}
+	
+
     function tambah_pelanggan($id_pelanggan,$nama_pelanggan,$no_hp,$jenis_kelamin)
     {
         $query="INSERT INTO pelanggan (id_pelanggan, nama_pelanggan, no_hp, jenis_kelamin) VALUES ('$id_pelanggan','$nama_pelanggan','$no_hp','$jenis_kelamin')";
